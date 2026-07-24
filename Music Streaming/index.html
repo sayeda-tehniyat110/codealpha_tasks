@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="music-player">
+        <div class="cover-art">
+            <div class="disc" id="disc"></div>
+        </div>
+        
+        <div class="song-info">
+            <h2 id="title">Song Title</h2>
+            <p id="artist">Artist Name</p>
+        </div>
+
+        <audio id="audio-element"></audio>
+
+        <div class="progress-wrapper">
+            <span id="current-time">0:00</span>
+            <input type="range" id="progress-bar" min="0" max="100" value="0">
+            <span id="duration">0:00</span>
+        </div>
+
+        <div class="controls">
+            <button id="prev-btn" class="control-btn">&#9664;&#9664;</button>
+            <button id="play-btn" class="control-btn play-pause">&#9654;</button>
+            <button id="next-btn" class="control-btn">&#9654;&#9654;</button>
+        </div>
+
+        <div class="volume-wrapper">
+            <span>&#128266;</span>
+            <input type="range" id="volume-slider" min="0" max="1" step="0.1" value="1">
+        </div>
+
+        <div class="playlist-section">
+            <h3>Playlist</h3>
+            <ul id="playlist">
+                <!-- Playlist items injected by JS -->
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
