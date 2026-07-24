@@ -1,0 +1,83 @@
+body{
+    margin:0;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #E8B4E8;    
+
+}
+#calculator{
+    font-family:Arial, Helvetica, sans-serif;
+    background-color:#F5F5F5;
+    border-radius: 25px;
+    max-width:500px;
+    overflow:hidden;
+
+}
+
+#display {
+    width: 100%;
+    padding: 20px;
+    font-size: 5rem;
+    text-align: right;
+    border: none;
+    box-sizing: border-box;
+    background: #c9ebe5 ;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    margin: 15px;
+    width: calc(100% - 30px);
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.1),
+                inset 0 0 20px rgba(255, 255, 255, 0.05);
+    
+    color: #8A8A9A ;
+    /* text-shadow: 0 0 10px rgba(255, 255, 255, 0.5); */
+}
+#keys{
+    display: grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:10px;
+    padding:25px;
+
+}
+button{
+    width:100px;
+    height:100px;
+    border-radius: 15px;
+    border:none;
+    background-color: #DCDCE8;
+    color: #7A7A8A;
+    font-size: 3rem;
+    font-weight: bold;
+    cursor:pointer;
+}
+button:hover{
+    /* background-color: hsl(0,0%,40%); */
+  
+  background: #c5c5d8;
+  transform: scale(0.97);
+
+}
+button:active{
+    background-color: hsl(0,0%,50%);
+}
+.C-btn{
+    background-color:#E8A0B4  ;
+    color: #ffff;
+}
+/* .operator-btn{
+    background-color: hsl(35,100%,55%);
+} */
+/* .operator-btn:hover{
+    background-color: hsl(35,100%,65%);
+}
+.operator-btn:active{
+    background-color: hsl(35,100%,75%);
+} */
+.equal{
+    background-color: #E8A0B4 ;
+    color: #ffffff;
+}
